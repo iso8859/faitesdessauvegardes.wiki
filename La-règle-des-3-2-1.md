@@ -1,6 +1,5 @@
 ## Voici une règle simple pour vos sauvegardes
 
-***
 **3 médias de sauvegarde**
 Vous avez déjà une copie sur votre machine, il faut donc prévoir deux copies supplémentaires sur deux supports différents.
 
