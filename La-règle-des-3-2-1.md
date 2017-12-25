@@ -1,6 +1,4 @@
-Voici une règle simple pour vos sauvegardes
-**2** emplacements de stockage
-**1** copie hors site
+# Voici une règle simple pour vos sauvegardes
 
 ***
 **3 médias de sauvegarde**
