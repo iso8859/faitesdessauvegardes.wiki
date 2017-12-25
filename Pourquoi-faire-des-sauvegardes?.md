@@ -9,7 +9,7 @@ Savez-vous qu'un disque dur tombe en panne? J'estime que c'est aussi fiable qu'u
 
 **Bref la fiabilité des disques dur n'est pas une science exacte. Sans évoquer les vols, les incendies, les erreurs...**
 
-Sauvegarder ce veut dire avoir une copie de secours de vos données, vos photos, pour pouvoir les retrouver en cas de panne du disque dur.
+Sauvegarder cela veut dire avoir une copie de secours de vos données, pour pouvoir les retrouver en cas de panne du disque dur.
 
 Dans ce dossier nous allons voir
 * Comment bien repérer vos données et ce qu'il faut sauvegarder
