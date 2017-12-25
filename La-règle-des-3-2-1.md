@@ -1,4 +1,4 @@
-# Voici une règle simple pour vos sauvegardes
+## Voici une règle simple pour vos sauvegardes
 
 ***
 **3 médias de sauvegarde**
