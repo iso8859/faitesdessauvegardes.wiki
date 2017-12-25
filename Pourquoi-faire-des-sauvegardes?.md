@@ -12,7 +12,8 @@ Savez-vous qu'un disque dur tombe en panne? J'estime que c'est aussi fiable qu'u
 Sauvegarder cela veut dire avoir une copie de secours de vos données, pour pouvoir les retrouver en cas de panne du disque dur.
 
 Dans ce dossier nous allons voir
-* La règle des 3-2-1
+* [La règle des 3-2-1](https://github.com/iso8859/faitesdessauvegardes/wiki/La-r%C3%A8gle-des-3-2-1)
+* [La règle des 3-2-1](La-r%C3%A8gle-des-3-2-1)
 * Comment bien repérer vos données et ce qu'il faut sauvegarder
 * Suivant la quantité de données et le type de vos données les stratégies de sauvegarde possibles
 * Bien comprendre la différence entre synchronisation et sauvegarde
