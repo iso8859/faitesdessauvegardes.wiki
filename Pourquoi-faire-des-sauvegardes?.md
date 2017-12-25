@@ -7,7 +7,7 @@ Elles se trouvent sur votre disque dur.
 
 Savez-vous qu'un disque dur tombe en panne? J'estime que c'est aussi fiable qu'une roue de voiture : cela s'use et surtout vous pouvez rouler sur un clou.
 
-Bref la fiabilité des disques dur n'est pas une science exacte. Sans évoquer les vols, les incendies, les erreurs...
+**Bref la fiabilité des disques dur n'est pas une science exacte. Sans évoquer les vols, les incendies, les erreurs...**
 
 Sauvegarder ce veut dire avoir une copie de secours de vos données, vos photos, pour pouvoir les retrouver en cas de panne du disque dur.
 
