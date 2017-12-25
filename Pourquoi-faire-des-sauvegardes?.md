@@ -1,4 +1,3 @@
-## Pourquoi faire sauvegardes?
 Version 1.0 du 25/12/2017
 
 Savez-vous où se trouve les photos de votre PC ou votre Mac?
