@@ -13,8 +13,10 @@ Sauvegarder ce veut dire avoir une copie de secours de vos données, vos photos,
 
 Dans ce dossier nous allons voir
 * Comment bien repérer vos données et ce qu'il faut sauvegarder
-* Suivant la quantité de données et le type de vos données les scénarios de sauvegarde possibles
+* Suivant la quantité de données et le type de vos données les stratégies de sauvegarde possibles
+* Sauvegarder sur un plusieurs disques dur externes
 * Sauvegarder chez Google
+* Sauvegarder chez Orange Cloud
 * Sauvegarder chez Hubic
 * Sauvegarder chez BlackBlaze B2.
 
