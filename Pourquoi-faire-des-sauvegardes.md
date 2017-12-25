@@ -1,0 +1,21 @@
+## Pourquoi faire sauvegardes?
+Version 1.0 du 25/12/2017
+
+Savez-vous où se trouve les photos de votre PC ou votre Mac?
+Elles se trouvent sur votre disque dur.
+
+![Disque dur](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Laptop-hard-drive-exposed.jpg/1280px-Laptop-hard-drive-exposed.jpg)
+
+Savez-vous qu'un disque dur tombe en panne? J'estime que c'est aussi fiable qu'une roue de voiture : cela s'use et surtout vous pouvez rouler sur un clou.
+
+Bref la fiabilité des disques dur n'est pas une science exacte. Sans évoquer les vols, les incendies, les erreurs...
+
+Sauvegarder ce veut dire avoir une copie de secours de vos données, vos photos, pour pouvoir les retrouver en cas de panne du disque dur.
+
+Dans ce dossier nous allons voir
+* Comment bien repérer vos données et ce qu'il faut sauvegarder
+* Suivant la quantité de données et le type de vos données les scénarios de sauvegarde possibles
+* Sauvegarder chez Google
+* Sauvegarder chez Hubic
+* Sauvegarder chez BlackBlaze B2.
+
