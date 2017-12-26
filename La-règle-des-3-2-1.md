@@ -18,4 +18,4 @@ Si vous n'utilisez que des disques dur vous mettez un disque hors de chez vous q
 ***
 **0 vérifier**
 
-J'ajoute la règle zéro : vérifier régulièrement vos sauvegardes et tester si elles fonctionnent.
+J'ajoute la règle zéro : vérifier régulièrement vos sauvegardes et tester si elles fonctionnent. Je le fais une fois par mois.
