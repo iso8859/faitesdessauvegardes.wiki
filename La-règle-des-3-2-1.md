@@ -14,3 +14,8 @@ Achetez deux disques durs de marque différentes ou encore mieux une copie sur d
 
 En cas de vol, d'incendie il faut pouvoir retrouver vos sauvegardes
 Si vous n'utilisez que des disques dur vous mettez un disque hors de chez vous que vous permutez régulièrement.
+
+***
+**0 vérifier**
+
+J'ajoute la règle zéro : vérifier régulièrement vos sauvegardes et tester si elles fonctionnent.
