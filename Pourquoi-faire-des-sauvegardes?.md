@@ -8,6 +8,7 @@ Elles se trouvent sur votre disque dur.
 Savez-vous qu'un disque dur tombe en panne? J'estime que c'est aussi fiable qu'une roue de voiture : cela s'use et surtout vous pouvez rouler sur un clou.
 
 **Bref la fiabilité des disques dur n'est pas une science exacte. Sans évoquer les vols, les incendies, les erreurs...**
+Autre règle que je préfère annoncer tout de suite : faire des sauvegardes cela coûte du temps et de l'argent. Si vous n'êtes pas prêt à y consacrer un peu de temps n'en faites pas.
 
 Sauvegarder cela veut dire avoir une copie de secours de vos données, pour pouvoir les retrouver en cas de panne du disque dur.
 
