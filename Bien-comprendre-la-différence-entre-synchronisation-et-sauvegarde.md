@@ -18,7 +18,8 @@ La déduplication c'est la suppression automatique des doublons.
 
 ### Sauvegarde
 + conserve toutes les versions.
-+ compression, déduplication et cryptage possible.
++ compression, déduplication et cryptage possible = gain de place et grande confidentialité.
 - impossible de travailler depuis le disque de sauvegarde.
 - obligation d'utiliser un logiciel de sauvegarde, pour sauvegarder et restaurer.
 - bien noter et ne jamais perdre la clé de cryptage car sinon la sauvegarde est inutilisable.
+- vérifier régulièrement que la sauvegarde fonctionne correctement.
