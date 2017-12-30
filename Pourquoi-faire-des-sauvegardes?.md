@@ -5,10 +5,10 @@ Elles se trouvent sur votre disque dur.
 
 ![Disque dur](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Laptop-hard-drive-exposed.jpg/1280px-Laptop-hard-drive-exposed.jpg)
 
-Savez-vous qu'un disque dur tombe en panne? J'estime que c'est aussi fiable qu'une roue de voiture : cela s'use et surtout vous pouvez rouler sur un clou.
+Savez-vous qu'un disque dur tombe en panne? Pareil pour les clés USB! J'estime que c'est aussi fiable qu'une roue de voiture : cela s'use et surtout vous pouvez rouler sur un clou.
 
 **Bref la fiabilité des disques dur n'est pas une science exacte. Sans évoquer les vols, les incendies, les erreurs...**
-Autre règle que je préfère annoncer tout de suite : faire des sauvegardes cela coûte du temps et de l'argent. Si vous n'êtes pas prêt à y consacrer un peu de temps n'en faites pas.
+Autre règle que je préfère annoncer tout de suite : faire des sauvegardes cela coûte du temps et de l'argent. Si vous n'êtes pas prêt à y consacrer un peu de temps n'en faites pas et préparez vous à tout perdre un jour ou l'autre.
 
 Sauvegarder cela veut dire avoir une copie de secours de vos données, pour pouvoir les retrouver en cas de panne du disque dur.
 
