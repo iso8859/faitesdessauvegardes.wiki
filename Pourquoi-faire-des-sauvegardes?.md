@@ -15,8 +15,8 @@ Sauvegarder cela veut dire avoir une copie de secours de vos données, pour pouv
 Dans ce dossier nous allons voir
 * [La règle des 3-2-1](La-r%C3%A8gle-des-3-2-1)
 * [Comment bien repérer vos données et ce qu'il faut sauvegarder](Comment-bien-repérer-vos-données-et-ce-qu'il-faut-sauvegarder)
-* Quelle sauvegarde pour quel volume?
-* Bien comprendre la différence entre synchronisation et sauvegarde
+* [Quelle sauvegarde pour quel volume?](Quelle-sauvegarde-pour-quel-volume%3F)
+* [Bien comprendre la différence entre synchronisation et sauvegarde](Bien-comprendre-la-diff%C3%A9rence-entre-synchronisation-et-sauvegarde)
 * Sauvegarder sur un plusieurs disques dur externes
 * Sauvegarder chez Google
 * Sauvegarder chez Hubic
