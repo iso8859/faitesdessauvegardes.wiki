@@ -16,7 +16,7 @@ Les volumes en informatique
 1 To = 1 Terra octet = 1024 * 1 Go. C'est souvent la taille de votre disque dur, c'est à dire le maximum d'information qu'il peut contenir.
 ***
 
-Voici la liste des sauvegardes que je propose, elles ont tout leurs avantages et leurs inconvénients.
+Voici la liste des sauvegardes que je connais, elles ont toutes leurs avantages et leurs inconvénients.
 
 N'oubliez pas que vous pouvez mixer les sauvegardes. Par exemple vers disque dur + Google.
 ***
@@ -31,4 +31,25 @@ Chez Google.
 
 Google propose un espace de stockage gratuit de 15 Go mais surtout propose de stocker vos photos et films gratuitement chez eux. Donc si vos documents hors photo représente moins de 15 Go c'est une bonne sauvegarde.
 * Bon logiciel de synchronisation [voir ici](Bien-comprendre-la-diff%C3%A9rence-entre-synchronisation-et-sauvegarde)
-* 
+* Avec Google [Takeout](https://takeout.google.com) vous pouvez tout récupérer assez facilement
+* Google Photo c'est aussi une application SmartPhone Android ou iPhone.
+
+***
+Chez Hubic.
+
+Hubic d'OVH offre 25 Go gratuit. Le logociel Hubic propose synchro et/ou sauvegarde.
+
+***
+Chez Dropbox.
+
+Dropbox propose un espace de stockage payant de 1 To (5 Go gratuit). Le grand avantage de Dropbox est le logiciel de synchro qui est une référence. Simple et efficace.
+***
+Chez Orange cloud.
+
+Suivant l'abonnement que vous avez chez Orange vous pouvez avoir jusqu'a 100 Go de stockage gratuit.
+
+***
+Backblaze
+
+C'est une entreprise qui propose le coût de sauvegarde le plus bas. Sauvegardez tout votre PC pour 5$ par mois. Malheureusement le logiciel de sauvegarde est un peu limite je trouve, surtout pour récupérer les données. Donc je conseille plutôt l'utilisation d'un autre logiciel gratuit compatible avec l'API Backblaze.
+
