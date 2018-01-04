@@ -1,8 +1,8 @@
-Attention de bien comprendre la différence entre synchronisation et sauvegarde.
+Attention faites bien la différence entre synchronisation et sauvegarde.
 
-Synchroniser = faire une copie exacte de vos fichiers et jeter l'ancienne copie.
+Synchroniser = faire une copie exacte de vos fichiers et jeter l'ancienne version.
 
-Sauvegarder = faire une copie de vos fichiers et conserver les anciennes copie un certain temps.
+Sauvegarder = faire une copie de vos fichiers et conserver les anciennes copies un certain temps.
 
 Donc si vous supprimez un dossier par erreur dans le cas d'une synchronisation vous perdez ce dossier sur la copie.
 
