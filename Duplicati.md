@@ -26,7 +26,19 @@ Duplicati apparaît dans les icônes
 ![Etape 6](../raw/master/images/duplicati6.png)
 
 Pour avoir l'interface d'utilisation cliquez sur l'icône avec le bouton droit de la souris puis choisissez Open
+
 ![Etape 5](../raw/master/images/duplicati5.png)
 
 Cette page web apparaît
 
+![Etape 7](../raw/master/images/duplicati7.png)
+
+Si vous avez l'écran en anglais vous pouvez changer cela depuis Settings
+
+![Etape 8](../raw/master/images/french1.png)
+
+Vous choisissez Français dans le menu
+![Etape 9](../raw/master/images/french2.png)
+
+Ne pas oublier de valider en appuyant dur OK.
+![Etape 10](../raw/master/images/french3.png)
