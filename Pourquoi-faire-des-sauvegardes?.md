@@ -3,7 +3,7 @@ Version 1.0 du 25/12/2017
 Savez-vous où se trouve les photos de votre PC ou votre Mac?
 Elles se trouvent sur votre disque dur.
 
-![Disque dur](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Laptop-hard-drive-exposed.jpg/1280px-Laptop-hard-drive-exposed.jpg)
+![Disque dur](../raw/master/images/dique-dur.jpg)
 
 Savez-vous qu'un disque dur tombe en panne? Pareil pour les clés USB! J'estime que c'est aussi fiable qu'une roue de voiture : cela s'use et surtout vous pouvez rouler sur un clou.
 
