@@ -1,10 +1,10 @@
-Duplicati est un logiciel de sauvegarde gratuit et Open Source
+Duplicati est un logiciel de sauvegarde gratuit et Open Source. Open Source cela veut dire qu'il est développé par plusieurs personnes et qu'ils fournissent le code.
 
 Son interface d'utilisation est en Français. Il fonctionne sur Windows - Mac - Linux. 
 
 Il offre tous les services dont nous avons besoin : sauvegarde planifiée, en local, distant, compression, déduplication et encryption.
 
-# Pour l'installer [rendez-vous sur cette page](https://www.duplicati.com/download)
+# Pour le télécharger [rendez-vous sur cette page](https://www.duplicati.com/download)
 
 Téléchargez la version qui correspond à votre système puis exécutez le. Le programme d'installation est en anglais mais le reste est en français.
 
