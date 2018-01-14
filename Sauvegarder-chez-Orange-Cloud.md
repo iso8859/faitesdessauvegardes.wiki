@@ -19,11 +19,9 @@ Le principe est le suivant : nous allons faire une sauvegarde sur votre disque d
 ![Dossier2](../raw/master/images/orange1-4.png)
 
 4) Sélectionnez le dossier c:\Sauvegarde
-![Dossier3](../raw/master/images/orange1-5.png) 
+![Dossier3](../raw/master/images/orange1-5.png)
 
-5) Créer un profil de sauvegarde comme expliqué ici avec la particularité de choisir c:\Sauvegarde comme destination.
+5) Créer un profil de sauvegarde (comme expliqué ici)[Sauvegarder-sur-un-ou-plusieurs-disques-dur-externes] avec la particularité de choisir c:\Sauvegarde comme destination.
 
-
-
-
-
+6) Vérifiez que des fichiers apparaissent bien dans les dossier c:\sauvegarde
+![Synchro](../raw/master/images/orange1-6.png)
