@@ -17,4 +17,6 @@
 9) Enfin combien de temps conserver les documents supprimés. A vous de choisir la bonne valeur.
 ![Options](../raw/master/images/disk1-6.png)
 
+C'est terminé, votre sauvegarde va commencer.
+
 L'erreur à ne pas faire est de copier la sauvegarde du disque A sur le disque B. En effet si la sauvegarde est mauvaise vous recopiez l'erreur.
