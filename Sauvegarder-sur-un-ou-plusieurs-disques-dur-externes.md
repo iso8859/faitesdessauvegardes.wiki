@@ -3,4 +3,18 @@
 
 ![Open](../raw/master/images/duplicati5.png)
 
+3) Branchez votre disque dur externe
+4) Appuyez sur **+ Ajouter sauvegarde**
+![Ajouter](../raw/master/images/disk1-1.png)
+5) Donnez un nom à votre sauvegarde. Mettez une clé de cryptage que vous ne perdrez jamais car sans elle vous ne pourrez jamais relire vos sauvegardes. Mon conseil : utiliser votre adresse postale ou votre livre préféré, ou votre film...
+![Nom](../raw/master/images/disk1-2.png)
+6) Montrez le disque dur externe que vous venez de brancher. Lettre E pour moi. Puis appuyez sur suivant.
+![Destination](../raw/master/images/disk1-3.png)
+7) Données source : c'est maintenant qu'il ne faut pas se tromper et oublier un dossier à sauvegarder. Si vous ne savez pas choisissez "Home" qui sauvegardera tous les dossiers essentiels (Mes documents, Mes images, Mes vidéos, Bureau...)
+![Source](../raw/master/images/disk1-4.png)
+8) Planification. Laissez les valeurs proposés, ainsi vous aurez une sauvegarde automatique une fois par jour.
+![Planification](../raw/master/images/disk1-5.png)
+9) Enfin combien de temps conserver les documents supprimés. A vous de choisir la bonne valeur.
+![Options](../raw/master/images/disk1-6.png)
+
 L'erreur à ne pas faire est de copier la sauvegarde du disque A sur le disque B. En effet si la sauvegarde est mauvaise vous recopiez l'erreur.
