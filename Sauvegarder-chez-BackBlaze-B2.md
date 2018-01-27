@@ -1,0 +1,26 @@
+La société américaine Back Blaze propose un espace de stockage sur internet.
+Deux avantages face aux nombreuses offres : le coût très bas, ils ne font que cela et essayent de le faire bien.
+Il faut donc ouvrir un compte payant chez eux et choisir l'offre B2.
+!(Allez sur https://www.backblaze.com/fr_FR/cloud-storage.html)[https://www.backblaze.com/fr_FR/cloud-storage.html]
+
+1) [Installer Duplicati](Duplicati)
+2) Ouvrez duplicati
+
+![Open](../raw/master/images/duplicati5.png)
+
+3) Appuyez sur **+ Ajouter sauvegarde**
+![Ajouter](../raw/master/images/disk1-1.png)
+4) Donnez un nom à votre sauvegarde. Mettez une clé de cryptage que vous ne perdrez jamais car sans elle vous ne pourrez jamais relire vos sauvegardes. Mon conseil : utiliser votre adresse postale ou votre livre préféré, ou votre film...
+![Nom](../raw/master/images/disk1-2.png)
+5) Selectionnez 
+![Destination](../raw/master/images/disk1-3.png)
+7) Données source : c'est maintenant qu'il ne faut pas se tromper et oublier un dossier à sauvegarder. Si vous ne savez pas choisissez "Home" qui sauvegardera tous les dossiers essentiels (Mes documents, Mes images, Mes vidéos, Bureau...)
+![Source](../raw/master/images/disk1-4.png)
+8) Planification. Laissez les valeurs proposés, ainsi vous aurez une sauvegarde automatique une fois par jour.
+![Planification](../raw/master/images/disk1-5.png)
+9) Enfin combien de temps conserver les documents supprimés. A vous de choisir la bonne valeur.
+![Options](../raw/master/images/disk1-6.png)
+
+C'est terminé, votre sauvegarde va commencer.
+
+L'erreur à ne pas faire est de copier la sauvegarde du disque A sur le disque B. En effet si la sauvegarde est mauvaise vous recopiez l'erreur.
