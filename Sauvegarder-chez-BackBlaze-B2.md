@@ -6,6 +6,7 @@ Il faut donc ouvrir un compte payant chez eux et choisir l'offre B2.
 [Allez sur https://www.backblaze.com/fr_FR/cloud-storage.html](https://www.backblaze.com/fr_FR/cloud-storage.html)
 
 a) Créer un compte
+
 ![Créer](../raw/master/images/bb1.png)
 
 
