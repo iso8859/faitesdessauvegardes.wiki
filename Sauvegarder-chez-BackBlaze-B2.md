@@ -3,7 +3,11 @@ La société américaine BackBlaze propose un espace de stockage sur internet.
 Deux avantages face aux nombreuses offres : le coût très bas, ils ne font que cela et essayent de le faire bien.
 
 Il faut donc ouvrir un compte payant chez eux et choisir l'offre B2.
-!(Allez sur https://www.backblaze.com/fr_FR/cloud-storage.html)[https://www.backblaze.com/fr_FR/cloud-storage.html]
+[Allez sur https://www.backblaze.com/fr_FR/cloud-storage.html](https://www.backblaze.com/fr_FR/cloud-storage.html)
+
+a) Créer un compte
+![Créer](../raw/master/images/bb1.png)
+
 
 1) [Installer Duplicati](Duplicati)
 2) Ouvrez duplicati
