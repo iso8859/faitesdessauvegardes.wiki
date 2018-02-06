@@ -28,7 +28,7 @@ Maintenant que votre compte BackBlaze B2 est crée nous allons l'utiliser depuis
 ![Ajouter](../raw/master/images/disk1-1.png)
 4) Donnez un nom à votre sauvegarde, par exemple "sauvegarde vers B2". Mettez une clé de cryptage que vous ne perdrez jamais car sans elle vous ne pourrez jamais relire vos sauvegardes. Mon conseil : utiliser votre adresse postale ou votre livre préféré, ou votre film...
 ![Nom](../raw/master/images/disk1-2.png)
-5) Selectionnez comme destination Back Blaze B2. Le bucket est le nom du container destination. Un peut comme la lettre C ou D sous Windows. Utiliser le même nom pour l'ensemble de vos PC. Le chemin du dossier sera le nom de votre PC, par exemple PC-Alex ou PC-Salon. Cliquez sur "Tester la connexion" et répondez par l'affirmative sur la création du bucket.
+5) Selectionnez comme destination Back Blaze B2. Le bucket est le nom du container destination. Un peut comme la lettre C ou D sous Windows. Utiliser le même nom pour l'ensemble de vos PC. Le chemin du dossier sera le nom de votre PC, par exemple PC-Alex ou PC-Salon. Coller vos clés de connexion à BackBlaze B2 puis cliquez sur "Tester la connexion" et répondez par l'affirmative sur la création du bucket.
 ![Destination](../raw/master/images/bb6.png)
 7) Données source : c'est maintenant qu'il ne faut pas se tromper et oublier un dossier à sauvegarder. Si vous ne savez pas choisissez "Home" qui sauvegardera tous les dossiers essentiels (Mes documents, Mes images, Mes vidéos, Bureau...)
 ![Source](../raw/master/images/disk1-4.png)
