@@ -23,5 +23,5 @@ Dans ce dossier nous allons voir
 * Sauvegarder chez Google
 * Sauvegarder chez Hubic
 * [Sauvegarder chez Orange Cloud](Sauvegarder-chez-Orange-Cloud)
-* Sauvegarder chez BlackBlaze B2.
+* [Sauvegarder chez BlackBlaze B2](Sauvegarder-chez-BackBlaze-B2)
 
