@@ -15,6 +15,8 @@ b) Récupérer la clé de sécurité
 ![Clé2](../raw/master/images/bb4.png)
 ![Clé5](../raw/master/images/bb5.png)
 
+Copier les deux clés avec une sélection à la souris + bouton droit copier.
+
 1) [Installer Duplicati](Duplicati)
 2) Ouvrez duplicati
 
