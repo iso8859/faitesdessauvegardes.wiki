@@ -1,6 +1,6 @@
 La société américaine BackBlaze propose un espace de stockage sur internet.
 
-Deux avantages face aux nombreuses offres : le coût très bas, ils ne font que cela et essayent de le faire bien.
+Deux avantages face aux nombreuses offres : le coût très bas, ils ne font que cela et essayent (et réussissent) à le faire très bien. Comme Duplicati propose le cryptage vos données sont illisibles sans votre clé secrète.
 
 Il faut donc ouvrir un compte payant chez eux et choisir l'offre B2.
 [Allez sur https://www.backblaze.com/fr_FR/cloud-storage.html](https://www.backblaze.com/fr_FR/cloud-storage.html)
@@ -33,6 +33,6 @@ b) Récupérer la clé de sécurité
 9) Enfin combien de temps conserver les documents supprimés. A vous de choisir la bonne valeur.
 ![Options](../raw/master/images/disk1-6.png)
 
-C'est terminé, votre sauvegarde va commencer.
+C'est terminé, votre sauvegarde va commencer chez BackBlaze B2.
 
-L'erreur à ne pas faire est de copier la sauvegarde du disque A sur le disque B. En effet si la sauvegarde est mauvaise vous recopiez l'erreur.
+Vous pouvez vérifier en allant voir les fichiers déposés sur le site BackBlaze B2.
