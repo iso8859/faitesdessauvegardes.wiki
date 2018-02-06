@@ -8,7 +8,12 @@ Il faut donc ouvrir un compte payant chez eux et choisir l'offre B2.
 a) Créer un compte
 
 ![Créer](../raw/master/images/bb1.png)
+![Valider](../raw/master/images/bb2.png)
 
+b) Récupérer la clé de sécurité
+![Clé1](../raw/master/images/bb3.png)
+![Clé2](../raw/master/images/bb4.png)
+![Clé5](../raw/master/images/bb5.png)
 
 1) [Installer Duplicati](Duplicati)
 2) Ouvrez duplicati
@@ -20,7 +25,7 @@ a) Créer un compte
 4) Donnez un nom à votre sauvegarde. Mettez une clé de cryptage que vous ne perdrez jamais car sans elle vous ne pourrez jamais relire vos sauvegardes. Mon conseil : utiliser votre adresse postale ou votre livre préféré, ou votre film...
 ![Nom](../raw/master/images/disk1-2.png)
 5) Selectionnez 
-![Destination](../raw/master/images/disk1-3.png)
+![Destination](../raw/master/images/bb6.png)
 7) Données source : c'est maintenant qu'il ne faut pas se tromper et oublier un dossier à sauvegarder. Si vous ne savez pas choisissez "Home" qui sauvegardera tous les dossiers essentiels (Mes documents, Mes images, Mes vidéos, Bureau...)
 ![Source](../raw/master/images/disk1-4.png)
 8) Planification. Laissez les valeurs proposés, ainsi vous aurez une sauvegarde automatique une fois par jour.
