@@ -33,11 +33,11 @@ Google propose un espace de stockage gratuit de 15 Go mais surtout propose de st
 * Bon logiciel de synchronisation [voir ici](Bien-comprendre-la-diff%C3%A9rence-entre-synchronisation-et-sauvegarde)
 * Avec Google [Takeout](https://takeout.google.com) vous pouvez tout récupérer assez facilement
 * Google Photo c'est aussi une application SmartPhone Android ou iPhone.
+Français/Anglais
 
 ***
 Chez Hubic.
-
-Hubic d'OVH offre 25 Go gratuit. Le logociel Hubic propose synchro et/ou sauvegarde.
+Service fermé.
 
 ***
 Chez Dropbox.
@@ -45,11 +45,16 @@ Chez Dropbox.
 Dropbox propose un espace de stockage payant de 1 To (5 Go gratuit). Le grand avantage de Dropbox est le logiciel de synchro qui est une référence. Simple et efficace.
 ***
 Chez Orange cloud.
-
-Suivant l'abonnement que vous avez chez Orange vous pouvez avoir jusqu'a 100 Go de stockage gratuit.
+Client de synchronisation non fiable, je déconseille.
 
 ***
-Backblaze
+Backblaze B2
 
-C'est une entreprise qui propose le coût de sauvegarde le plus bas. Sauvegardez tout votre PC pour 5$ par mois. Malheureusement le logiciel de sauvegarde est un peu limite je trouve, surtout pour récupérer les données. Donc je conseille plutôt l'utilisation d'un autre logiciel gratuit compatible avec l'API Backblaze.
+C'est une entreprise qui propose le coût de sauvegarde très bas. Sauvegardez tout votre PC pour 5$ par mois. Malheureusement le logiciel de sauvegarde est un peu limite je trouve, surtout pour récupérer les données. Donc je conseille plutôt l'utilisation d'un autre logiciel gratuit compatible avec l'API Backblaze.
+Interface web en français.
 
+***
+Wasabi
+
+Encore moins cher que Backblaze mais uniquement pour les anglophones. Minimum de facturation $5. Superbe interface web.
+Compatible Amazon S3 donc de nombreux logiciels disponible.
