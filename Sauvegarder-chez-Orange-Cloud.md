@@ -2,6 +2,8 @@ Orange propose un espace de stockage qui va de 10 à 100Go avec les offres ADSL/
 
 _Attention je présente ici l'offre Cloud pour les particuliers. Pour les pros c'est Sugar Sync et vu la complexité du produit laissez tomber et passez sur [Back Blaze B2](Sauvegarder-chez-BackBlaze-B2)._
 
+_Attention N°2 : laissez tomber Orange cloud, la dernière version du client est une grosse rigolade. Impossible de mémoriser le mot de passe, impossible de sauvegarder certain fichier sans raison.. Manque de fiabilité et donc ne pas utiliser._
+
 En bas à gauche vous avez le volume disponible.
 
 ![Volume](../raw/master/images/orange1-1.png)
