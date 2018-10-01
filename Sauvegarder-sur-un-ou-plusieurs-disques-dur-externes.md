@@ -22,7 +22,7 @@ Si vous ciblez plusieurs disques c'est ici qu'il faut mettre
 
 Comme chemin de destination mettez ce que vous voulez à partir du moment où il ne contient pas de fichier disk1.txt ou disk2.txt
 
-Sur le second profil de sauvegarde vous mettre bien entendu disk2.txt. Lors du fonctionnement Duplicati va remplacer *:\SauvegardeDuplicati par c:\SauvegardeDuplicati, d:\SauvegardeDuplicati, e:\SauvegardeDuplicati et va retenir le premier dossier qui contient le marker (disk1.txt ou disk2.txt)
+Sur le second profil de sauvegarde vous mettre bien entendu disk2.txt. Lors du fonctionnement Duplicati va remplacer *:\SauvegardeDuplicati par c:\SauvegardeDuplicati, d:\SauvegardeDuplicati, e:\SauvegardeDuplicati, etc... et va retenir le premier dossier qui contient le marker (disk1.txt ou disk2.txt)
 ![Destination](../raw/master/images/disk1-3.png)
 7) Données source : c'est maintenant qu'il ne faut pas se tromper et oublier un dossier à sauvegarder. Si vous ne savez pas choisissez "Home" qui sauvegardera tous les dossiers essentiels (Mes documents, Mes images, Mes vidéos, Bureau...)
 ![Source](../raw/master/images/disk1-4.png)
