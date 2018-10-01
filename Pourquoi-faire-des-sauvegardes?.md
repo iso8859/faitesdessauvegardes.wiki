@@ -1,4 +1,4 @@
-Version 1.1 du 06/02/2018
+Version 1.2 du 01/10/2018
 
 Savez-vous où se trouve les photos de votre PC ou votre Mac?
 Elles se trouvent sur votre disque dur.
@@ -20,6 +20,7 @@ Dans ce dossier nous allons voir
 * [Quelle sauvegarde pour quel volume?](Quelle-sauvegarde-pour-quel-volume%3F)
 * [Bien comprendre la différence entre synchronisation et sauvegarde](Bien-comprendre-la-diff%C3%A9rence-entre-synchronisation-et-sauvegarde)
 * [Sauvegarder sur un ou plusieurs disques dur externes](Sauvegarder-sur-un-ou-plusieurs-disques-dur-externes)
+* [Sauvegarder chez Wasabi](Sauvegarder-chez-Wasabi) <- le plus économique et fiable mais tout en anglais
 * [Sauvegarder chez BlackBlaze B2](Sauvegarder-chez-BackBlaze-B2) <- je préconise, facile et pérenne.
 * Sauvegarder chez Google (à faire)
 * [Sauvegarder chez Orange Cloud](Sauvegarder-chez-Orange-Cloud)
