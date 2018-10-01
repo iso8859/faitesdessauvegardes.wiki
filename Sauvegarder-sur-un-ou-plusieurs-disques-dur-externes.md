@@ -13,8 +13,11 @@ Il faudra créer autant de profil de sauvegarde que vous avez de disques.
 5) Donnez un nom à votre sauvegarde. Mettez une clé de cryptage que vous ne perdrez jamais car sans elle vous ne pourrez jamais relire vos sauvegardes. Mon conseil : utiliser votre adresse postale ou votre livre préféré, ou votre film...
 ![Nom](../raw/master/images/disk1-2.png)
 6) Montrez le disque dur externe que vous venez de brancher. Lettre E pour moi. Puis appuyez sur suivant.
+
 Si vous ciblez plusieurs disques c'est ici qu'il faut mettre
+
 --alternate-destination-marker = disk1.txt
+
 --alternate-target-paths = *:\SauvegardeDuplicati
 ![Destination](../raw/master/images/disk1-3.png)
 7) Données source : c'est maintenant qu'il ne faut pas se tromper et oublier un dossier à sauvegarder. Si vous ne savez pas choisissez "Home" qui sauvegardera tous les dossiers essentiels (Mes documents, Mes images, Mes vidéos, Bureau...)
