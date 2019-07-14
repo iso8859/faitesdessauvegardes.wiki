@@ -19,6 +19,7 @@ Dans ce dossier nous allons voir
 * [Comment bien repérer vos données et ce qu'il faut sauvegarder](Comment-bien-repérer-vos-données-et-ce-qu'il-faut-sauvegarder)
 * [Quelle sauvegarde pour quel volume?](Quelle-sauvegarde-pour-quel-volume%3F)
 * [Bien comprendre la différence entre synchronisation et sauvegarde](Bien-comprendre-la-diff%C3%A9rence-entre-synchronisation-et-sauvegarde)
+* [Sauvegarder simplement avec le logiciel inclus dans Windows](Sauvegarder-vers-un-disque-externe)
 * [Sauvegarder sur un ou plusieurs disques dur externes](Sauvegarder-sur-un-ou-plusieurs-disques-dur-externes)
 * [Sauvegarder chez Wasabi](Sauvegarder-chez-Wasabi) <- le plus économique et fiable mais tout en anglais
 * [Sauvegarder chez BlackBlaze B2](Sauvegarder-chez-BackBlaze-B2) <- je préconise, facile et pérenne.
