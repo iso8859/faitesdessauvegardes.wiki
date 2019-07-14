@@ -24,6 +24,5 @@ Dans ce dossier nous allons voir
 * [Sauvegarder chez Wasabi](Sauvegarder-chez-Wasabi) <- le plus économique et fiable mais tout en anglais
 * [Sauvegarder chez BlackBlaze B2](Sauvegarder-chez-BackBlaze-B2) <- je préconise, facile et pérenne.
 * Sauvegarder chez Google (à faire)
-* [Sauvegarder chez Orange Cloud](Sauvegarder-chez-Orange-Cloud)
 
 mot clés : alternative crashplan, carbonite, sugarsync, backup
